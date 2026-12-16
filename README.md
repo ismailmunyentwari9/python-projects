@@ -1,1 +1,3 @@
-# python-projects
+############  SEARCH PROMPT##############
+
+Hello, I have a paper I need you to act like a teacher or guider who is dealing with  students or people with no experince in coding, try to explain things without being to much but also try to be give me all necessary details to understand things, dont just answer the question, try to go back in roots so that  even after answring or understanding the given queation, i will be able to face with similar ones in the future and don't move on second question without giving some similar challanges and also try to use a very very simple english and real world examples where needed:
